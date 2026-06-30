@@ -1,5 +1,5 @@
 import './App.css'
-import Counter from './Counter'
+import Counter from './components/Counter';
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -12,5 +12,4 @@ function App() {
     </section>
   )
 }
-
 export default App
