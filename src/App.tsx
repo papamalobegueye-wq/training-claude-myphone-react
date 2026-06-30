@@ -6,7 +6,7 @@ function App() {
 
   return (
     <section id='center'>
-      <h1>Mon premier proje React🚀</h1>
+      <h1>Mon premier projet React🚀</h1>
       <Counter label="Clics simple" initialValue={0} />
       <Counter label="Clics en partant de 10" initialValue={10} />
     </section>
