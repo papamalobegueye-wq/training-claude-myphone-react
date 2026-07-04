@@ -9,6 +9,7 @@ function App() {
       <h1>Mon premier projet React🚀</h1>
       <Counter label="Clics simple" initialValue={0} />
       <Counter label="Clics en partant de 10" initialValue={10} />
+      
     </section>
   )
 }

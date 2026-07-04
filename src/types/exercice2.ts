@@ -1,6 +1,6 @@
-type Role = "admin" | "user" | "guest";
+// type Role = "admin" | "user" | "guest";
 
-interface Produit {
+export interface Produit {
     nom: string;
     prix: number;
     categorie: string;
